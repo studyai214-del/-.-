@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>صدقة جارية على روح الدكتور عبدالله</title>
+<meta name="claude:search" content="Arabic sadaqah jariyah page dedicated to the soul of Dr. Abdullah and all Muslims. Visitors read duas for the deceased, short Quran surahs and Ayat al-Kursi, and use a tap counter for dhikr and istighfar whose reward is gifted to him. Emerald and gold design with light and dark modes. Also called a memorial charity page or ongoing charity website.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap">
+<style>
+:root{
+  --bg:#eef3ee;--card:#fbfdfb;--ink:#17261f;--muted:#55675d;--line:#cfdcd2;
+  --brand:#14523f;--on-brand:#fff;--gold:#9a6f12;--soft:#e1ece4;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0c1b18;--card:#12251f;--ink:#e8f1ec;--muted:#9db3a8;--line:#244035;
+    --brand:#5fcaa4;--on-brand:#06201a;--gold:#e0b95c;--soft:#183229;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0c1b18;--card:#12251f;--ink:#e8f1ec;--muted:#9db3a8;--line:#244035;
+  --brand:#5fcaa4;--on-brand:#06201a;--gold:#e0b95c;--soft:#183229;color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,Tahoma,Arial,sans-serif;line-height:1.9;font-size:17px}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+.ar{font-family:Amiri,"Traditional Arabic",serif}
+
+/* hero */
+.hero{text-align:center;padding:64px 18px 52px;position:relative;overflow:hidden}
+.hero svg.star{position:absolute;top:50%;left:50%;width:520px;max-width:140%;transform:translate(-50%,-50%);color:var(--gold);opacity:.13;pointer-events:none}
+.hero>*{position:relative}
+.bism{font-size:26px;color:var(--gold);margin:0 0 18px}
+.hero h1{font-family:Amiri,serif;font-size:clamp(44px,12vw,76px);line-height:1.2;margin:0;color:var(--brand);font-weight:700}
+.hero .for{font-size:20px;margin:18px auto 6px;max-width:30ch}
+.hero .for b{font-family:Amiri,serif;font-size:30px;color:var(--gold);display:block;line-height:1.5}
+.hero .sub{color:var(--muted);margin:0}
+.go{display:inline-block;margin-top:26px;padding:12px 28px;border-radius:999px;background:var(--brand);color:var(--on-brand);text-decoration:none;font-weight:700}
+.go:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+section{padding:34px 0}
+h2{font-family:Amiri,serif;font-size:32px;color:var(--brand);margin:0 0 6px}
+.lead{color:var(--muted);margin:0 0 20px}
+.hadith{border-right:4px solid var(--gold);padding:6px 20px;margin:0;background:var(--soft);border-radius:10px}
+.hadith p{font-family:Amiri,serif;font-size:24px;line-height:2;margin:8px 0}
+.hadith small{color:var(--muted)}
+
+/* duas */
+.dua{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:14px}
+.dua p{font-family:Amiri,serif;font-size:23px;line-height:2.05;margin:0 0 8px}
+.dua button,.btn{font:inherit;font-size:14px;background:none;border:1px solid var(--line);color:var(--brand);border-radius:8px;padding:4px 14px;cursor:pointer}
+.dua button:hover,.btn:hover{background:var(--soft)}
+
+/* quran */
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+summary{cursor:pointer;padding:14px 20px;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;color:var(--gold)}
+details[open] summary::after{content:"−"}
+details .txt{padding:2px 22px 18px;font-family:Amiri,serif;font-size:25px;line-height:2.3;text-align:center}
+
+/* counter */
+.counter{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 18px;text-align:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:20px}
+.chip{font:inherit;font-size:15px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
+#phrase{font-family:Amiri,serif;font-size:30px;min-height:56px;margin:0 0 10px;color:var(--gold)}
+#tap{width:190px;height:190px;border-radius:50%;border:0;background:var(--brand);color:var(--on-brand);font-family:Cairo,sans-serif;font-size:60px;font-weight:700;cursor:pointer;box-shadow:0 0 0 10px var(--soft),0 0 0 11px var(--line);touch-action:manipulation;transition:transform .08s}
+#tap:active{transform:scale(.95)}
+.total{margin:22px 0 4px;color:var(--muted)}
+.total b{color:var(--ink);font-size:22px}
+.gift{margin:14px auto 0;max-width:36ch;font-family:Amiri,serif;font-size:21px;color:var(--gold)}
+
+footer{text-align:center;padding:40px 18px 56px;color:var(--muted)}
+footer .ar{font-size:23px;color:var(--ink);line-height:2.1}
+.toast{min-height:24px;color:var(--brand);font-size:15px;margin-top:10px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#tap{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="star" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width=".6"><rect x="20" y="20" width="60" height="60"/><rect x="20" y="20" width="60" height="60" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="30"/><circle cx="50" cy="50" r="20"/><rect x="33" y="33" width="34" height="34" transform="rotate(22.5 50 50)"/></g></svg>
+  <p class="bism ar">بسم الله الرحمن الرحيم</p>
+  <h1>صدقة جارية</h1>
+  <p class="for">على روح<b>الدكتور عبدالله</b>وجميع المسلمين والمسلمات</p>
+  <p class="sub">اللهم ارحمهم واغفر لهم</p>
+  <a class="go" href="#counter">ابدأ الآن</a>
+</header>
+
+<main class="wrap">
+
+<section>
+  <figure class="hadith" style="margin:0">
+    <p>إِذَا مَاتَ الْإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلَّا مِنْ ثَلَاثَةٍ: إِلَّا مِنْ صَدَقَةٍ جَارِيَةٍ، أَوْ عِلْمٍ يُنْتَفَعُ بِهِ، أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ</p>
+    <small>رواه مسلم</small>
+  </figure>
+  <p class="lead" style="margin-top:18px">كل دعاء تدعوه أو سورة تقرؤها أو تسبيحة تقولها هنا، وكل مرة تشارك فيها هذه الصفحة، يصل أجرها بإذن الله إلى روح الدكتور عبدالله وجميع المسلمين.</p>
+</section>
+
+<section id="duas">
+  <h2>أدعية للمتوفى</h2>
+  <p class="lead">اقرأ الدعاء بقلب حاضر، أو انسخه وأرسله لمن تحب.</p>
+  <div id="duaList"></div>
+</section>
+
+<section id="quran">
+  <h2>اقرأ وأهدِ الثواب</h2>
+  <p class="lead">اضغط على السورة لتفتحها.</p>
+  <details><summary>سورة الفاتحة</summary><div class="txt">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ<br>الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ<br>الرَّحْمَٰنِ الرَّحِيمِ<br>مَالِكِ يَوْمِ الدِّينِ<br>إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ<br>اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ<br>صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ</div></details>
+  <details><summary>آية الكرسي</summary><div class="txt">اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ</div></details>
+  <details><summary>سورة الإخلاص</summary><div class="txt">قُلْ هُوَ اللَّهُ أَحَدٌ<br>اللَّهُ الصَّمَدُ<br>لَمْ يَلِدْ وَلَمْ يُولَدْ<br>وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ</div></details>
+  <details><summary>سورة الفلق</summary><div class="txt">قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ<br>مِن شَرِّ مَا خَلَقَ<br>وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ<br>وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ<br>وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ</div></details>
+  <details><summary>سورة الناس</summary><div class="txt">قُلْ أَعُوذُ بِرَبِّ النَّاسِ<br>مَلِكِ النَّاسِ<br>إِلَٰهِ النَّاسِ<br>مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ<br>الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ<br>مِنَ الْجِنَّةِ وَالنَّاسِ</div></details>
+</section>
+
+<section id="counter">
+  <h2>عدّاد الذكر</h2>
+  <p class="lead">اختر الذكر، ثم اضغط على الدائرة كلما قلته.</p>
+  <div class="counter">
+    <div class="chips" id="chips" role="group" aria-label="اختر الذكر"></div>
+    <p id="phrase" class="ar" aria-live="polite"></p>
+    <button id="tap" aria-label="عدّ تسبيحة">0</button>
+    <p class="total">إجمالي ما ذكرتَه على هذا الجهاز: <b id="total">0</b></p>
+    <button class="btn" id="reset">ابدأ العدّ من جديد</button>
+    <p class="gift">اللهم اجعل ثواب ما ذكرتُه هديةً لروح الدكتور عبدالله وجميع المسلمين</p>
+  </div>
+</section>
+
+<section id="share" style="text-align:center">
+  <h2>شارك الأجر</h2>
+  <p class="lead">من دلّ على خير فله مثل أجر فاعله. أرسل الصفحة لمن تحب.</p>
+  <button class="btn" id="shareBtn" style="font-size:17px;padding:10px 26px">شارك الصفحة</button>
+  <p class="toast" id="toast" role="status"></p>
+</section>
+
+</main>
+
+<footer>
+  <p class="ar">اللهم اغفر له وارحمه، واجعل قبره روضة من رياض الجنة،<br>واجمعنا به في مستقر رحمتك</p>
+  <p>رحمه الله وجميع موتى المسلمين</p>
+</footer>
+
+<script>
+const duas = [
+ "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ",
+ "اللَّهُمَّ ثَبِّتْهُ عِنْدَ السُّؤَالِ",
+ "اللَّهُمَّ اجْعَلْ قَبْرَهُ رَوْضَةً مِنْ رِيَاضِ الْجَنَّةِ، وَلَا تَجْعَلْهُ حُفْرَةً مِنْ حُفَرِ النَّارِ",
+ "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا، وَشَاهِدِنَا وَغَائِبِنَا، وَصَغِيرِنَا وَكَبِيرِنَا، وَذَكَرِنَا وَأُنْثَانَا",
+ "اللَّهُمَّ اجْمَعْنَا بِهِ فِي جَنَّاتِ النَّعِيمِ، مَعَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ"
+];
+const dhikr = ["سُبْحَانَ اللَّهِ","الْحَمْدُ لِلَّهِ","لَا إِلَٰهَ إِلَّا اللَّهُ","اللَّهُ أَكْبَرُ","أَسْتَغْفِرُ اللَّهَ","اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ"];
+const $ = id => document.getElementById(id);
+const toast = t => { $("toast").textContent = t; setTimeout(() => $("toast").textContent = "", 3500); };
+
+/* duas */
+duas.forEach(t => {
+  const d = document.createElement("div"); d.className = "dua";
+  const p = document.createElement("p"); p.textContent = t;
+  const b = document.createElement("button"); b.textContent = "انسخ الدعاء";
+  b.onclick = async () => {
+    try { await navigator.clipboard.writeText(t); b.textContent = "تم النسخ"; }
+    catch (e) { b.textContent = "تعذّر النسخ"; }
+    setTimeout(() => b.textContent = "انسخ الدعاء", 2000);
+  };
+  d.append(p, b); $("duaList").append(d);
+});
+
+/* counter (kept per device, never shared) */
+let counts = {}, cur = 0;
+try { counts = JSON.parse(localStorage.getItem("sj_counts") || "{}"); } catch (e) { counts = {}; }
+const save = () => { try { localStorage.setItem("sj_counts", JSON.stringify(counts)); } catch (e) {} };
+function draw() {
+  $("phrase").textContent = dhikr[cur];
+  $("tap").textContent = counts[cur] || 0;
+  $("total").textContent = Object.values(counts).reduce((a, b) => a + b, 0);
+  [...$("chips").children].forEach((c, i) => c.setAttribute("aria-pressed", i === cur));
+}
+dhikr.forEach((t, i) => {
+  const c = document.createElement("button"); c.className = "chip ar"; c.textContent = t;
+  c.onclick = () => { cur = i; draw(); }; $("chips").append(c);
+});
+$("tap").onclick = () => { counts[cur] = (counts[cur] || 0) + 1; save(); draw(); if (navigator.vibrate) navigator.vibrate(12); };
+$("reset").onclick = () => { counts = {}; save(); draw(); };
+draw();
+
+/* share */
+$("shareBtn").onclick = async () => {
+  const data = { title: document.title, text: "صدقة جارية على روح الدكتور عبدالله وجميع المسلمين", url: location.href };
+  try {
+    if (navigator.share) await navigator.share(data);
+    else { await navigator.clipboard.writeText(location.href); toast("تم نسخ رابط الصفحة"); }
+  } catch (e) { toast("انسخ الرابط من شريط العنوان وأرسله"); }
+};
+</script>
+</body>
+</html>
